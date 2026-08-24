@@ -1,0 +1,8 @@
+{
+  "name": "enterprise/b2b-supplychain-procure-hub-laravel-procurement-erp-v2026-b60",
+  "description": "Multi-Vendor B2B Supply Chain & Automated Procurement Portal - PHP 8.3 / Laravel 11 & Blade Enterprise Procurement ERP",
+  "type": "project",
+  "require": {
+    "php": "^8.2"
+  }
+}
